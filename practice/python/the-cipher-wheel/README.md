@@ -1,6 +1,6 @@
 # The Cipher Wheel
 
-*Every letter has an alias - you just need the right codebook.*
+*Bob goes by Zoz around here*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/the_cipher_wheel)
 
